@@ -21,7 +21,7 @@ Continuous since 2026-06-08 (Polymarket) and 2026-06-13 (Predict.fun). Downloada
 
 | | |
 |---|---|
-| Polymarket sample day | [polymarket-tick-data-samples](https://github.com/outcometick/polymarket-tick-data-samples) |
+| Polymarket sample day | [polymarket-data-samples](https://github.com/outcometick/polymarket-data-samples) |
 | Predict.fun sample day | [predict.fun-data-samples](https://github.com/outcometick/predict.fun-data-samples) |
 | Smart-money trade history (preview) | [polymarket-smart-money-data-samples](https://github.com/outcometick/polymarket-smart-money-data-samples) |
 | Reversal stats, updated daily | [polymarket-reversal-stats](https://github.com/outcometick/polymarket-reversal-stats) · [predict-fun-reversal-stats](https://github.com/outcometick/predict-fun-reversal-stats) |
