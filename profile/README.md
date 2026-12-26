@@ -30,7 +30,7 @@ The same data as it happens, over WebSocket: order books, best bid and ask, trad
 | Kalshi sample day | [kalshi-data-samples](https://github.com/outcometick/kalshi-data-samples) |
 | Live stream: recorded WebSocket messages and example clients | [live-stream-samples](https://github.com/outcometick/live-stream-samples) |
 | Smart-money trade history (preview) | [polymarket-smart-money-data-samples](https://github.com/outcometick/polymarket-smart-money-data-samples) |
-| Reversal stats, updated daily | [polymarket-reversal-stats](https://github.com/outcometick/polymarket-reversal-stats) · [predict-fun-reversal-stats](https://github.com/outcometick/predict-fun-reversal-stats) |
+| Reversal stats, updated daily | [polymarket-reversal-stats](https://github.com/outcometick/polymarket-reversal-stats) · [predict-fun-reversal-stats](https://github.com/outcometick/predict-fun-reversal-stats) · [kalshi-reversal-stats](https://github.com/outcometick/kalshi-reversal-stats) |
 
 ## Build and backtest
 
